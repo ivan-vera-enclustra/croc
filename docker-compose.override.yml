@@ -1,0 +1,4 @@
+services:
+  pulp-docker:
+    image: hpretl/iic-osic-tools:2024.12   # o 2024.09 / 2024.06 (cualquiera 2024.xx)
+

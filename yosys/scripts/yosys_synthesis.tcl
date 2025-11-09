@@ -19,7 +19,8 @@ source scripts/yosys_common.tcl
 set abc_script [processAbcScript scripts/abc-opt.script]
 
 # read liberty files and prepare some variables
-source scripts/init_tech.tcl
+#source scripts/init_tech.tcl
+source scripts/init_tech_sky130.tcl
 
 yosys plugin -i slang.so
 # default from yosys_common.tcl: top_design=croc_chip; sv_flist=../croc.flist

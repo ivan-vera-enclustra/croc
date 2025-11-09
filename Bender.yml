@@ -23,6 +23,11 @@ dependencies:
 
 sources:
   # Level 0
+  - target: sky130
+    files:
+      - tech/sky130/tc_clk.sv
+      - tech/sky130/tc_sram_impl.sv
+
   - target: ihp13
     files:
       - ihp13/tc_clk.sv

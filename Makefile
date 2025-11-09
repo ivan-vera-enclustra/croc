@@ -117,7 +117,8 @@ verilator: verilator/obj_dir/Vtb_croc_soc
 # Bender manages the different IPs and can be used to generate file-lists for synthesis
 TOP_DESIGN     ?= croc_chip
 DUT_DESIGN	   ?= croc_soc
-BENDER_TARGETS ?= asic ihp13 rtl synthesis
+# PDK  can be set to sky130 or original ihp13
+BENDER_TARGETS ?= asic sky130 rtl synthesis 
 SV_DEFINES     ?= VERILATOR SYNTHESIS COMMON_CELLS_ASSERTS_OFF
 
 ## Generate croc.flist used to read design in yosys
